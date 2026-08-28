@@ -1,7 +1,3 @@
-Yes. The current README is too polished and has a lot of phrases like “robust, production-ready,” which makes it feel AI-generated.
-
-I’d make it more straightforward, like this:
-
 # InsuredMine Backend Service
 
 Node.js backend for managing insurance policy data. It supports CSV uploads, policy search, data aggregation, scheduled posts, and CPU monitoring.
