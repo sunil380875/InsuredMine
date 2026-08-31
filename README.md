@@ -167,7 +167,7 @@ src/
 │   └── uploadWorker.js
 ├── utils/
 │   └── cpuMonitor.js
-├── models/
+├── modules/
 └── app.js
 ```
 
